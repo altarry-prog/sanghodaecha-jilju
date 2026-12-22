@@ -8,7 +8,8 @@
 1. 먼저 [ART_DIRECTION.md](https://raw.githubusercontent.com/altarry-prog/sanghodaecha-jilju/main/ART_DIRECTION.md)를 읽어 색, 모양, 분위기를 익힌다.
 2. `refs/`의 그림이 현재 게임 모델의 실제 모습이다. 트럭과 도서관의 생김새는 이 그림을 따른다.
 3. [GPT_PROMPTS.md](https://raw.githubusercontent.com/altarry-prog/sanghodaecha-jilju/main/GPT_PROMPTS.md)에 요청 10개가 순위별로 있다. 사용자가 말한 번호의 요청만 수행하고, 거기 적힌 크기와 파일 이름을 지킨다.
-4. 실제 자동차 회사, 기존 게임과 영화, 실존 인물, 실제 상표와 시 로고를 닮게 그리지 않는다. 다치는 사람이나 무기는 그리지 않는다. 요청에 적힌 글자 말고는 글자를 넣지 않는다.
+4. 저장소에 쓸 수 있으면 완성한 그림을 `incoming/` 폴더에 요청문의 파일 이름 그대로 올린다. 쓸 수 없으면 대화에서 그림을 보여 주기만 하면 된다.
+5. 실제 자동차 회사, 기존 게임과 영화, 실존 인물, 실제 상표와 시 로고를 닮게 그리지 않는다. 다치는 사람이나 무기는 그리지 않는다. 요청에 적힌 글자 말고는 글자를 넣지 않는다.
 
 ## 참고 그림
 
