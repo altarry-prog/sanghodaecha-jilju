@@ -36,3 +36,10 @@ PC와 아이폰 세로·가로에서 타이틀 여백, 12개 아이콘과 실제
 - [landmarks.mjs](bucheon/landmarks.mjs) · 한글 지명이 붙는 길가 간판과 보조 화면 표시. WebKit 390×844, 844×390, 1280×720에서 16장 로드, 화면 경계, 중복 억제, 자동 숨김과 제거를 단독 확인했습니다. 게임 안에서 조작부와 겹치는지 확인해 주세요.
 - [원본 시트](bucheon/source/) 4장은 보관용입니다.
 - 하늘 4종 sky_day, sky_sunset, sky_night, sky_rain과 도서관 3종 concept_library_1~3, 트럭 강화 concept_truck_upgrades를 PNG로 전달했습니다. 콘셉트는 모형 제작 참고용입니다.
+
+## 결과 도장과 추가 아이콘, 로딩 트럭
+
+- stamps.png · 1536×1024 투명, 512 정사각형 3열 2행. S 특급 배송, A 당일 도착, B 정상 도착, C 도착은 함, 파란 F 연체와 다시 배달, 마지막은 빈칸. 이전 버전은 drafts/에 보관했습니다.
+- icon_settings.png · 256×256 투명 설정 톱니바퀴.
+- icon_upgrade_stamp.png · 256×256 투명 별 도장.
+- loading_truck.png · 512×512 투명, 오른쪽을 향해 달리는 트럭.
