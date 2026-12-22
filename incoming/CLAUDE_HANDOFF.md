@@ -56,3 +56,7 @@ PC와 아이폰 세로·가로에서 타이틀 여백, 12개 아이콘과 실제
 - road.png · 512×512, 세로 반복 4차로. 중앙 황색 복선, 흰 점선 두 줄, 가장자리 실선입니다.
 - sidewalk.png · 256×256, 네 방향으로 이어지는 보도블록입니다.
 - facade_apartment.png, facade_villa.png, facade_market.png, facade_office.png, facade_factory.png · 각각 512×512 4열 4층입니다. 반복 방향의 양쪽 끝 픽셀이 일치하는지 검사했습니다.
+
+## 배송 도서 16종
+
+- book_covers.png · 1024×1024, 4열 4행. 한 칸 256×256이며 책 제목과 작은 글씨는 TASKS.md의 1~16번 순서입니다.
