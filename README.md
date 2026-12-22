@@ -5,6 +5,8 @@
 
 ## 이 저장소를 읽는 이미지 담당 AI에게
 
+**지금 할 일은 [TASKS.md](https://raw.githubusercontent.com/altarry-prog/sanghodaecha-jilju/main/TASKS.md)에 있다. 작업을 시작할 때마다 이 파일을 먼저 읽고, 위에서부터 순서대로 한다.**
+
 1. 먼저 [ART_DIRECTION.md](https://raw.githubusercontent.com/altarry-prog/sanghodaecha-jilju/main/ART_DIRECTION.md)를 읽어 색, 모양, 분위기를 익힌다.
 2. `refs/`의 그림이 현재 게임 모델의 실제 모습이다. 트럭과 도서관의 생김새는 이 그림을 따른다.
 3. [GPT_PROMPTS.md](https://raw.githubusercontent.com/altarry-prog/sanghodaecha-jilju/main/GPT_PROMPTS.md)에 요청 10개가 순위별로 있다. 사용자가 말한 번호의 요청만 수행하고, 거기 적힌 크기와 파일 이름을 지킨다.
