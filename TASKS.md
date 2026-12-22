@@ -20,7 +20,7 @@
 - [x] 아이콘 12개 `ui_icons.png`, `ui_icons.json`
 - [x] 등급 도장 `stamps.png` (그대로 사용. 등급 이름은 게임이 글자로 붙인다)
 - [x] 하늘 배경 4장 `sky_*.png`
-- [x] 인물 표정 `cast_librarian.png`(도착 도서관 사서로 사용), `cast_driver.png`(보관)
+- [x] 인물 표정 `cast_librarian.png`(도착 도서관 사서), `cast_driver.png`(기사님)
 - [x] 부천 명소 그림 16장 `bucheon/*.webp` (길가 안내판과 판 선택 화면용으로 전달)
 - [x] 콘셉트 그림 `concept_library_1~3.png`, `concept_truck_upgrades.png` (모형 참고용)
 - [x] 상동도서관 모형 `models/sangdong.glb` (0.58배로 줄여 6판 도착지로 사용)
@@ -71,10 +71,8 @@
 15. "My First Truck", "영어 그림책". 알파벳 블록
 16. "반납 도서", "15곳에서 돌아옴". 여러 책이 끈으로 묶인 꾸러미
 
-### 6. 등장인물 추가 · `cast_control.png`, `cast_driver_back.png`
-투명 배경, 이미 올린 `cast_librarian.png`와 같은 그림체. 실존 인물을 닮지 않게.
-- `cast_control.png` 1024×1024, 가로 2칸: 관제 사서(도서관 사서와 다른 사람). 헤드셋, 머그잔, 얼굴과 어깨. 표정이 거의 변하지 않는 것이 웃음 포인트다. 표정 2종(평온 / 아주 조금 놀람: 눈썹만 살짝 올라감)
-- `cast_driver_back.png` 1024×1024, 1칸: 기사님의 뒷모습. 운전석에 앉아 운전대를 잡은 손과 뒤통수, 주황 조끼. **얼굴은 보이지 않는다**(이야기에서 기사님 얼굴은 끝까지 나오지 않는다).
+### 6. 관제 사서 · `cast_control.png`
+1024×1024, 투명 배경, 가로 2칸. 이미 올린 `cast_librarian.png`와 같은 그림체. 관제 사서(도서관 사서와 다른 사람, 실존 인물을 닮지 않게). 헤드셋, 머그잔, 얼굴과 어깨. 표정이 거의 변하지 않는 것이 웃음 포인트다. 표정 2종(평온 / 아주 조금 놀람: 눈썹만 살짝 올라감).
 
 ### 7. 이야기 장면 2장 · `scene_start.png`, `scene_mid.png`
 각 1536×864(가로 16:9), 영화 포스터처럼 진지하게. 트럭은 `refs/ref_truck.jpg`, 도서관은 `refs/ref_byeolbit.jpg` 모습.
